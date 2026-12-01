@@ -5,6 +5,7 @@ meta:
 build:
   artifacts:
     "index.html": /
+    "vse-dlya-prazdnika.html": /
     "p*aa1.html": /
     "*.css": /
     "*.js": /
