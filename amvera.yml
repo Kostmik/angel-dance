@@ -1,0 +1,20 @@
+meta:
+  environment: static_web
+  toolchain:
+    name: html
+build:
+  artifacts:
+    "index.html": /
+    "p*aa1.html": /
+    "*.css": /
+    "*.js": /
+    "favicon.ico": /
+    "dist": /
+    "fancybox": /
+    "highslide": /
+    "images": /
+    "img": /
+    "informer": /
+    "jquery": /
+    "scin": /
+    "watch": /
